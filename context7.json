@@ -1,0 +1,15 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "targa-qr (JavaScript)",
+  "description": "Read the QR codes in avatars and uploaded images in JavaScript and TypeScript, labelled link, email, phone, wifi, contact card or text, with image preparation for hard codes and safety limits for untrusted uploads.",
+  "folders": [],
+  "excludeFolders": ["test", "scripts"],
+  "excludeFiles": [],
+  "rules": [
+    "Import named functions: `import { scan, scanWith, scanLuma, scanImageData } from \"targa-qr\"`. The package is ESM only and every scan is async.",
+    "An image without a QR code gives an empty report, not an error; errors are QrError with a `code` for images that were not scanned (limits, unsupported or broken files).",
+    "Pass options as a plain object: `scanWith(bytes, { timeBudget: 100, maxCodes: 1 })`; timeBudget is in milliseconds.",
+    "In browsers the decoder's .wasm is fetched from the jsDelivr CDN unless loadDecoder({ wasmUrl }) is called first; Node.js reads it from node_modules.",
+    "WebP is decoded only where the platform can (browsers); in Node.js pass options.decodeImage or call scanImageData with pixels you decoded."
+  ]
+}

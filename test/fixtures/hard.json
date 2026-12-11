@@ -1,0 +1,7542 @@
+[
+ {
+  "bytes": 1752,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "inverted",
+  "file": "inverted-0.png",
+  "name": "inverted-0",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     13,
+     13,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     13,
+     13,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2317,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "inverted",
+  "file": "inverted-1.png",
+  "name": "inverted-1",
+  "rust": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3067,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "inverted",
+  "file": "inverted-2.png",
+  "name": "inverted-2",
+  "rust": {
+   "passes": 41,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 41,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3254,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "inverted",
+  "file": "inverted-3.png",
+  "name": "inverted-3",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     25,
+     25,
+     174,
+     174
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     25,
+     25,
+     174,
+     174
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1413,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "inverted",
+  "file": "inverted-4.png",
+  "name": "inverted-4",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     13,
+     13,
+     63,
+     63
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     13,
+     13,
+     63,
+     63
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3007,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "inverted",
+  "file": "inverted-5.png",
+  "name": "inverted-5",
+  "rust": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 161020,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "inverted",
+  "file": "inverted-6.png",
+  "name": "inverted-6",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     94,
+     74,
+     146,
+     146
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     94,
+     74,
+     146,
+     146
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 231312,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "inverted",
+  "file": "inverted-7.png",
+  "name": "inverted-7",
+  "rust": {
+   "passes": 35,
+   "rects": [
+    [
+     98,
+     78,
+     150,
+     150
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 35,
+   "rects": [
+    [
+     98,
+     78,
+     150,
+     150
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 115766,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "inverted",
+  "file": "inverted-8.png",
+  "name": "inverted-8",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     85,
+     65,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     85,
+     65,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 126748,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "inverted",
+  "file": "inverted-9.png",
+  "name": "inverted-9",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     88,
+     68,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     88,
+     68,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 164294,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "inverted",
+  "file": "inverted-10.png",
+  "name": "inverted-10",
+  "rust": {
+   "passes": 39,
+   "rects": [
+    [
+     91,
+     71,
+     105,
+     105
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 39,
+   "rects": [
+    [
+     91,
+     71,
+     105,
+     105
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 244092,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "inverted",
+  "file": "inverted-11.png",
+  "name": "inverted-11",
+  "rust": {
+   "passes": 36,
+   "rects": [
+    [
+     94,
+     74,
+     174,
+     174
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 36,
+   "rects": [
+    [
+     94,
+     74,
+     174,
+     174
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 612289,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "small_in_large",
+  "file": "small-0.jpg",
+  "name": "small-0",
+  "rust": {
+   "passes": 22,
+   "rects": [
+    [
+     1114,
+     212,
+     58,
+     59
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 22,
+   "rects": [
+    [
+     1114,
+     212,
+     58,
+     59
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 612345,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "small_in_large",
+  "file": "small-1.jpg",
+  "name": "small-1",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     752,
+     398,
+     75,
+     76
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     752,
+     398,
+     75,
+     76
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 1388262,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "small_in_large",
+  "file": "small-2.jpg",
+  "name": "small-2",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     2208,
+     78,
+     58,
+     58
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 25,
+   "rects": [
+    [
+     2208,
+     78,
+     58,
+     58
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 1913253,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "small_in_large",
+  "file": "small-3.jpg",
+  "name": "small-3",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     1220,
+     1400,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     1220,
+     1400,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 3762117,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "small_in_large",
+  "file": "small-4.jpg",
+  "name": "small-4",
+  "rust": {
+   "passes": 42,
+   "rects": [
+    [
+     2002,
+     2305,
+     42,
+     42
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 42,
+   "rects": [
+    [
+     2002,
+     2305,
+     42,
+     42
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 1882360,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "small_in_large",
+  "file": "small-5.jpg",
+  "name": "small-5",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     1165,
+     2615,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     1165,
+     2615,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 613201,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "small_in_large",
+  "file": "small-6.jpg",
+  "name": "small-6",
+  "rust": {
+   "passes": 22,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 22,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 619240,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "small_in_large",
+  "file": "small-7.jpg",
+  "name": "small-7",
+  "rust": {
+   "passes": 23,
+   "rects": [
+    [
+     806,
+     667,
+     96,
+     97
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 23,
+   "rects": [
+    [
+     806,
+     667,
+     96,
+     97
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 1368001,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "small_in_large",
+  "file": "small-8.jpg",
+  "name": "small-8",
+  "rust": {
+   "passes": 25,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 25,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 1899358,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "small_in_large",
+  "file": "small-9.jpg",
+  "name": "small-9",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     1117,
+     117,
+     117,
+     117
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     1117,
+     117,
+     117,
+     117
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 3780900,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "small_in_large",
+  "file": "small-10.jpg",
+  "name": "small-10",
+  "rust": {
+   "passes": 43,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 43,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 1870099,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "small_in_large",
+  "file": "small-11.jpg",
+  "name": "small-11",
+  "rust": {
+   "passes": 30,
+   "rects": [
+    [
+     1269,
+     2144,
+     121,
+     119
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 30,
+   "rects": [
+    [
+     1269,
+     2144,
+     121,
+     119
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 7073,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-0.png",
+  "name": "tiny-0",
+  "rust": {
+   "passes": 27,
+   "rects": [
+    [
+     42,
+     31,
+     52,
+     51
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 27,
+   "rects": [
+    [
+     42,
+     31,
+     52,
+     51
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 4509,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-1.png",
+  "name": "tiny-1",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     37,
+     27,
+     39,
+     39
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     37,
+     27,
+     39,
+     39
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 14249,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-2.png",
+  "name": "tiny-2",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     32,
+     24,
+     42,
+     41
+    ]
+   ],
+   "steps": [
+    [
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     32,
+     24,
+     42,
+     41
+    ]
+   ],
+   "steps": [
+    [
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 4795,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-3.png",
+  "name": "tiny-3",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     28,
+     21,
+     38,
+     38
+    ]
+   ],
+   "steps": [
+    [
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     28,
+     21,
+     38,
+     38
+    ]
+   ],
+   "steps": [
+    [
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3328,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-4.png",
+  "name": "tiny-4",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     37,
+     27,
+     37,
+     37
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     37,
+     27,
+     37,
+     37
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 17030,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-5.png",
+  "name": "tiny-5",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     32,
+     23,
+     46,
+     47
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     32,
+     23,
+     46,
+     47
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 5680,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-6.png",
+  "name": "tiny-6",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     28,
+     21,
+     41,
+     41
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     28,
+     21,
+     41,
+     41
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3839,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-7.png",
+  "name": "tiny-7",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     24,
+     18,
+     33,
+     33
+    ]
+   ],
+   "steps": [
+    [
+     "upscaled"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     24,
+     18,
+     33,
+     33
+    ]
+   ],
+   "steps": [
+    [
+     "upscaled"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 20393,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-8.png",
+  "name": "tiny-8",
+  "rust": {
+   "passes": 33,
+   "rects": [
+    [
+     31,
+     24,
+     51,
+     51
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 33,
+   "rects": [
+    [
+     31,
+     24,
+     51,
+     51
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 5940,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-9.png",
+  "name": "tiny-9",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     26,
+     21,
+     46,
+     45
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     26,
+     21,
+     46,
+     45
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2943,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-10.png",
+  "name": "tiny-10",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     23,
+     18,
+     30,
+     30
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     23,
+     18,
+     30,
+     30
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 12467,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "tiny_modules",
+  "file": "tiny-11.png",
+  "name": "tiny-11",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     20,
+     16,
+     37,
+     38
+    ]
+   ],
+   "steps": [
+    [
+     "sharpened"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     20,
+     16,
+     37,
+     38
+    ]
+   ],
+   "steps": [
+    [
+     "sharpened"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3105,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-0.png",
+  "name": "low-contrast-0",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2252,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-1.png",
+  "name": "low-contrast-1",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2904,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-2.png",
+  "name": "low-contrast-2",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2694,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-3.png",
+  "name": "low-contrast-3",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1506,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-4.png",
+  "name": "low-contrast-4",
+  "rust": {
+   "passes": 17,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 17,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2581,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-5.png",
+  "name": "low-contrast-5",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 27964,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-6.png",
+  "name": "low-contrast-6",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 22063,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-7.png",
+  "name": "low-contrast-7",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 27720,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-8.png",
+  "name": "low-contrast-8",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 27599,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-9.png",
+  "name": "low-contrast-9",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 16876,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-10.png",
+  "name": "low-contrast-10",
+  "rust": {
+   "passes": 17,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 17,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 27467,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "low_contrast",
+  "file": "low-contrast-11.png",
+  "name": "low-contrast-11",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2150,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "coloured",
+  "file": "coloured-0.png",
+  "name": "coloured-0",
+  "rust": {
+   "passes": 33,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 33,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1739,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "coloured",
+  "file": "coloured-1.png",
+  "name": "coloured-1",
+  "rust": {
+   "passes": 33,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 33,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2649,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "coloured",
+  "file": "coloured-2.png",
+  "name": "coloured-2",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2946,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "coloured",
+  "file": "coloured-3.png",
+  "name": "coloured-3",
+  "rust": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1348,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "coloured",
+  "file": "coloured-4.png",
+  "name": "coloured-4",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2650,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "coloured",
+  "file": "coloured-5.png",
+  "name": "coloured-5",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2674,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "coloured",
+  "file": "coloured-6.png",
+  "name": "coloured-6",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2054,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "coloured",
+  "file": "coloured-7.png",
+  "name": "coloured-7",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2152,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "coloured",
+  "file": "coloured-8.png",
+  "name": "coloured-8",
+  "rust": {
+   "passes": 33,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 33,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3066,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "coloured",
+  "file": "coloured-9.png",
+  "name": "coloured-9",
+  "rust": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1458,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "coloured",
+  "file": "coloured-10.png",
+  "name": "coloured-10",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 25,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2634,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "coloured",
+  "file": "coloured-11.png",
+  "name": "coloured-11",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2414,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "logo",
+  "file": "logo-0.png",
+  "name": "logo-0",
+  "rust": {
+   "passes": 30,
+   "rects": [
+    [
+     17,
+     17,
+     132,
+     132
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 30,
+   "rects": [
+    [
+     17,
+     17,
+     132,
+     132
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2281,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "logo",
+  "file": "logo-1.png",
+  "name": "logo-1",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3847,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "logo",
+  "file": "logo-2.png",
+  "name": "logo-2",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     25,
+     25,
+     222,
+     222
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     25,
+     25,
+     222,
+     222
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2442,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "logo",
+  "file": "logo-3.png",
+  "name": "logo-3",
+  "rust": {
+   "passes": 30,
+   "rects": [
+    [
+     17,
+     17,
+     132,
+     132
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 30,
+   "rects": [
+    [
+     17,
+     17,
+     132,
+     132
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1557,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "logo",
+  "file": "logo-4.png",
+  "name": "logo-4",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     21,
+     21,
+     125,
+     125
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     21,
+     21,
+     125,
+     125
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3088,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "logo",
+  "file": "logo-5.png",
+  "name": "logo-5",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     25,
+     25,
+     198,
+     198
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     25,
+     25,
+     198,
+     198
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 49911,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "logo",
+  "file": "logo-6.png",
+  "name": "logo-6",
+  "rust": {
+   "passes": 37,
+   "rects": [
+    [
+     19,
+     19,
+     148,
+     147
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 37,
+   "rects": [
+    [
+     19,
+     19,
+     148,
+     147
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 59945,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "logo",
+  "file": "logo-7.png",
+  "name": "logo-7",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     26,
+     26,
+     176,
+     176
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     26,
+     26,
+     176,
+     176
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 130077,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "logo",
+  "file": "logo-8.png",
+  "name": "logo-8",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     33,
+     33,
+     286,
+     286
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     33,
+     33,
+     286,
+     286
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 56787,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "logo",
+  "file": "logo-9.png",
+  "name": "logo-9",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     23,
+     23,
+     179,
+     178
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     23,
+     23,
+     179,
+     178
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 48215,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "logo",
+  "file": "logo-10.png",
+  "name": "logo-10",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     30,
+     29,
+     173,
+     174
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     30,
+     29,
+     173,
+     174
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 108875,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "logo",
+  "file": "logo-11.png",
+  "name": "logo-11",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     36,
+     36,
+     279,
+     279
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 25,
+   "rects": [
+    [
+     36,
+     36,
+     279,
+     279
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 197820,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "rotated",
+  "file": "rotated-0.png",
+  "name": "rotated-0",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     114,
+     114,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     114,
+     114,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 214090,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "rotated",
+  "file": "rotated-1.png",
+  "name": "rotated-1",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     118,
+     118,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     118,
+     118,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 256371,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "rotated",
+  "file": "rotated-2.png",
+  "name": "rotated-2",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     122,
+     122,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     122,
+     122,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 208544,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "rotated",
+  "file": "rotated-3.png",
+  "name": "rotated-3",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     114,
+     114,
+     94,
+     93
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     114,
+     114,
+     94,
+     93
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 226330,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "rotated",
+  "file": "rotated-4.png",
+  "name": "rotated-4",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     121,
+     121,
+     98,
+     98
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     121,
+     121,
+     98,
+     98
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 341428,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "rotated",
+  "file": "rotated-5.png",
+  "name": "rotated-5",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     128,
+     128,
+     190,
+     190
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     128,
+     128,
+     190,
+     190
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 250824,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "rotated",
+  "file": "rotated-6.png",
+  "name": "rotated-6",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     119,
+     119,
+     121,
+     122
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     119,
+     119,
+     121,
+     122
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 279991,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "rotated",
+  "file": "rotated-7.png",
+  "name": "rotated-7",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     124,
+     124,
+     142,
+     142
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     124,
+     124,
+     142,
+     142
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 349643,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "rotated",
+  "file": "rotated-8.png",
+  "name": "rotated-8",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     128,
+     128,
+     196,
+     195
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     128,
+     128,
+     196,
+     195
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 228828,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "rotated",
+  "file": "rotated-9.png",
+  "name": "rotated-9",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     129,
+     116,
+     88,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     129,
+     116,
+     88,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 248437,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "rotated",
+  "file": "rotated-10.png",
+  "name": "rotated-10",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     124,
+     128,
+     120,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     124,
+     128,
+     120,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 379735,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "rotated",
+  "file": "rotated-11.png",
+  "name": "rotated-11",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     173,
+     131,
+     152,
+     209
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     173,
+     131,
+     152,
+     209
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 27743,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "blurred",
+  "file": "blurred-0.png",
+  "name": "blurred-0",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     16,
+     116,
+     117
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     16,
+     116,
+     117
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 39429,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "blurred",
+  "file": "blurred-1.png",
+  "name": "blurred-1",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     25,
+     25,
+     150,
+     150
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     25,
+     25,
+     150,
+     150
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 90602,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "blurred",
+  "file": "blurred-2.png",
+  "name": "blurred-2",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     32,
+     33,
+     232,
+     232
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 25,
+   "rects": [
+    [
+     32,
+     33,
+     232,
+     232
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 30454,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "blurred",
+  "file": "blurred-3.png",
+  "name": "blurred-3",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     16,
+     16,
+     116,
+     117
+    ]
+   ],
+   "steps": [
+    [
+     "sharpened"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     16,
+     16,
+     116,
+     117
+    ]
+   ],
+   "steps": [
+    [
+     "sharpened"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 16187,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "blurred",
+  "file": "blurred-4.png",
+  "name": "blurred-4",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     25,
+     25,
+     125,
+     125
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     25,
+     25,
+     125,
+     125
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 76681,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "blurred",
+  "file": "blurred-5.png",
+  "name": "blurred-5",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     33,
+     32,
+     232,
+     233
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 25,
+   "rects": [
+    [
+     33,
+     32,
+     232,
+     233
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 28493,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "blurred",
+  "file": "blurred-6.png",
+  "name": "blurred-6",
+  "rust": {
+   "passes": 26,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 39429,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "blurred",
+  "file": "blurred-7.png",
+  "name": "blurred-7",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     25,
+     25,
+     150,
+     150
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     25,
+     25,
+     150,
+     150
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 76361,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "blurred",
+  "file": "blurred-8.png",
+  "name": "blurred-8",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     32,
+     32,
+     232,
+     233
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 25,
+   "rects": [
+    [
+     32,
+     32,
+     232,
+     233
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 28088,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "blurred",
+  "file": "blurred-9.png",
+  "name": "blurred-9",
+  "rust": {
+   "passes": 26,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 29886,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "blurred",
+  "file": "blurred-10.png",
+  "name": "blurred-10",
+  "rust": {
+   "passes": 26,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 91951,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "blurred",
+  "file": "blurred-11.png",
+  "name": "blurred-11",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     33,
+     33,
+     232,
+     232
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 25,
+   "rects": [
+    [
+     33,
+     33,
+     232,
+     232
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1367,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-0.jpg",
+  "name": "jpeg-0",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     8,
+     8,
+     59,
+     59
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     8,
+     8,
+     59,
+     59
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1924,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-1.jpg",
+  "name": "jpeg-1",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     12,
+     12,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     12,
+     12,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3146,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-2.jpg",
+  "name": "jpeg-2",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1677,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-3.jpg",
+  "name": "jpeg-3",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     8,
+     8,
+     59,
+     59
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 15,
+   "rects": [
+    [
+     8,
+     8,
+     59,
+     59
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2566,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-4.jpg",
+  "name": "jpeg-4",
+  "rust": {
+   "passes": 33,
+   "rects": [
+    [
+     72,
+     58,
+     64,
+     62
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 33,
+   "rects": [
+    [
+     72,
+     58,
+     64,
+     62
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 4923,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-5.jpg",
+  "name": "jpeg-5",
+  "rust": {
+   "passes": 30,
+   "rects": [
+    [
+     77,
+     62,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 30,
+   "rects": [
+    [
+     77,
+     62,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3002,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-6.jpg",
+  "name": "jpeg-6",
+  "rust": {
+   "passes": 30,
+   "rects": [
+    [
+     69,
+     54,
+     58,
+     58
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 30,
+   "rects": [
+    [
+     69,
+     54,
+     58,
+     58
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 4077,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-7.jpg",
+  "name": "jpeg-7",
+  "rust": {
+   "passes": 33,
+   "rects": [
+    [
+     73,
+     58,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 33,
+   "rects": [
+    [
+     73,
+     58,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 3361,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-8.jpg",
+  "name": "jpeg-8",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     76,
+     62,
+     116,
+     115
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     76,
+     62,
+     116,
+     115
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2175,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-9.jpg",
+  "name": "jpeg-9",
+  "rust": {
+   "passes": 33,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 33,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2690,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-10.jpg",
+  "name": "jpeg-10",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     72,
+     57,
+     64,
+     64
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     72,
+     57,
+     64,
+     64
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 5051,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "jpeg",
+  "file": "jpeg-11.jpg",
+  "name": "jpeg-11",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     76,
+     61,
+     117,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     76,
+     61,
+     117,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1461,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-0.png",
+  "name": "no-quiet-0",
+  "rust": {
+   "passes": 14,
+   "rects": [
+    [
+     1,
+     1,
+     85,
+     85
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 14,
+   "rects": [
+    [
+     1,
+     1,
+     85,
+     85
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2013,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-1.png",
+  "name": "no-quiet-1",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     41,
+     41,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 24,
+   "rects": [
+    [
+     41,
+     41,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 111237,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-2.png",
+  "name": "no-quiet-2",
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     61,
+     61,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 38,
+   "rects": [
+    [
+     61,
+     61,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1952,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-3.png",
+  "name": "no-quiet-3",
+  "rust": {
+   "passes": 37,
+   "rects": [
+    [
+     34,
+     34,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 37,
+   "rects": [
+    [
+     34,
+     34,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 897,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-4.png",
+  "name": "no-quiet-4",
+  "rust": {
+   "passes": 14,
+   "rects": [
+    [
+     1,
+     1,
+     82,
+     82
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 14,
+   "rects": [
+    [
+     1,
+     1,
+     82,
+     82
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2711,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-5.png",
+  "name": "no-quiet-5",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     41,
+     41,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     41,
+     41,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 80007,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-6.png",
+  "name": "no-quiet-6",
+  "rust": {
+   "passes": 37,
+   "rects": [
+    [
+     61,
+     61,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 37,
+   "rects": [
+    [
+     61,
+     61,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1668,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-7.png",
+  "name": "no-quiet-7",
+  "rust": {
+   "passes": 30,
+   "rects": [
+    [
+     35,
+     35,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 30,
+   "rects": [
+    [
+     35,
+     35,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1847,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-8.png",
+  "name": "no-quiet-8",
+  "rust": {
+   "passes": 30,
+   "rects": [
+    [
+     1,
+     1,
+     143,
+     143
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 30,
+   "rects": [
+    [
+     1,
+     1,
+     143,
+     143
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2132,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-9.png",
+  "name": "no-quiet-9",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     41,
+     41,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     41,
+     41,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 78593,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-10.png",
+  "name": "no-quiet-10",
+  "rust": {
+   "passes": 30,
+   "rects": [
+    [
+     60,
+     60,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "upscaled"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 30,
+   "rects": [
+    [
+     60,
+     60,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "upscaled"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2720,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "no_quiet_zone",
+  "file": "no-quiet-11.png",
+  "name": "no-quiet-11",
+  "rust": {
+   "passes": 37,
+   "rects": [
+    [
+     36,
+     36,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 37,
+   "rects": [
+    [
+     36,
+     36,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 13446,
+  "expect": [
+   "https://example.com/join?ref=4417",
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "several",
+  "file": "several-0.png",
+  "name": "several-0",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     37,
+     47,
+     58,
+     58
+    ],
+    [
+     490,
+     70,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     37,
+     47,
+     58,
+     58
+    ],
+    [
+     490,
+     70,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1318785,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234",
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "several",
+  "file": "several-1.png",
+  "name": "several-1",
+  "rust": {
+   "passes": 27,
+   "rects": [
+    [
+     69,
+     389,
+     71,
+     71
+    ],
+    [
+     40,
+     50,
+     75,
+     75
+    ],
+    [
+     493,
+     73,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi",
+    "https://t.me/+AbCdEfGh1234",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 27,
+   "rects": [
+    [
+     69,
+     389,
+     71,
+     71
+    ],
+    [
+     40,
+     50,
+     75,
+     75
+    ],
+    [
+     493,
+     73,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi",
+    "https://t.me/+AbCdEfGh1234",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 26059,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+   "mailto:deals@example.org?subject=Hi",
+   "tel:+15550100",
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "several",
+  "file": "several-2.png",
+  "name": "several-2",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     73,
+     393,
+     77,
+     78
+    ],
+    [
+     487,
+     67,
+     58,
+     58
+    ],
+    [
+     43,
+     53,
+     116,
+     116
+    ],
+    [
+     513,
+     413,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100",
+    "mailto:deals@example.org?subject=Hi",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     73,
+     393,
+     77,
+     78
+    ],
+    [
+     487,
+     67,
+     58,
+     58
+    ],
+    [
+     43,
+     53,
+     116,
+     116
+    ],
+    [
+     513,
+     413,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100",
+    "mailto:deals@example.org?subject=Hi",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1353227,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi",
+   "tel:+15550100"
+  ],
+  "family": "several",
+  "file": "several-3.png",
+  "name": "several-3",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     37,
+     47,
+     58,
+     58
+    ],
+    [
+     490,
+     70,
+     63,
+     63
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi",
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 31,
+   "rects": [
+    [
+     37,
+     47,
+     58,
+     58
+    ],
+    [
+     490,
+     70,
+     63,
+     63
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi",
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 24397,
+  "expect": [
+   "tel:+15550100",
+   "Contact me on the other app: user_8842",
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "several",
+  "file": "several-4.png",
+  "name": "several-4",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     40,
+     50,
+     63,
+     63
+    ],
+    [
+     69,
+     389,
+     71,
+     71
+    ],
+    [
+     493,
+     73,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100",
+    "https://example.com/join?ref=4417",
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     40,
+     50,
+     63,
+     63
+    ],
+    [
+     69,
+     389,
+     71,
+     71
+    ],
+    [
+     493,
+     73,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100",
+    "https://example.com/join?ref=4417",
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1277078,
+  "expect": [
+   "Contact me on the other app: user_8842",
+   "https://example.com/join?ref=4417",
+   "https://t.me/+AbCdEfGh1234",
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "several",
+  "file": "several-5.png",
+  "name": "several-5",
+  "rust": {
+   "passes": 27,
+   "rects": [
+    [
+     487,
+     67,
+     58,
+     58
+    ],
+    [
+     73,
+     392,
+     91,
+     93
+    ],
+    [
+     43,
+     53,
+     116,
+     116
+    ],
+    [
+     513,
+     413,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234",
+    "Contact me on the other app: user_8842",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 27,
+   "rects": [
+    [
+     487,
+     67,
+     58,
+     58
+    ],
+    [
+     73,
+     392,
+     91,
+     93
+    ],
+    [
+     43,
+     53,
+     116,
+     116
+    ],
+    [
+     513,
+     413,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234",
+    "Contact me on the other app: user_8842",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 13446,
+  "expect": [
+   "https://example.com/join?ref=4417",
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "several",
+  "file": "several-6.png",
+  "name": "several-6",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     37,
+     47,
+     58,
+     58
+    ],
+    [
+     490,
+     70,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     37,
+     47,
+     58,
+     58
+    ],
+    [
+     490,
+     70,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1319634,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234",
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "several",
+  "file": "several-7.png",
+  "name": "several-7",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     69,
+     389,
+     71,
+     71
+    ],
+    [
+     40,
+     50,
+     75,
+     75
+    ],
+    [
+     493,
+     73,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi",
+    "https://t.me/+AbCdEfGh1234",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 26,
+   "rects": [
+    [
+     69,
+     389,
+     71,
+     71
+    ],
+    [
+     40,
+     50,
+     75,
+     75
+    ],
+    [
+     493,
+     73,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi",
+    "https://t.me/+AbCdEfGh1234",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 26059,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+   "mailto:deals@example.org?subject=Hi",
+   "tel:+15550100",
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "several",
+  "file": "several-8.png",
+  "name": "several-8",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     73,
+     393,
+     77,
+     78
+    ],
+    [
+     487,
+     67,
+     58,
+     58
+    ],
+    [
+     43,
+     53,
+     116,
+     116
+    ],
+    [
+     513,
+     413,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100",
+    "mailto:deals@example.org?subject=Hi",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     73,
+     393,
+     77,
+     78
+    ],
+    [
+     487,
+     67,
+     58,
+     58
+    ],
+    [
+     43,
+     53,
+     116,
+     116
+    ],
+    [
+     513,
+     413,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100",
+    "mailto:deals@example.org?subject=Hi",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1354566,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi",
+   "tel:+15550100"
+  ],
+  "family": "several",
+  "file": "several-9.png",
+  "name": "several-9",
+  "rust": {
+   "passes": 29,
+   "rects": [
+    [
+     37,
+     47,
+     58,
+     58
+    ],
+    [
+     490,
+     70,
+     63,
+     63
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi",
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 29,
+   "rects": [
+    [
+     37,
+     47,
+     58,
+     58
+    ],
+    [
+     490,
+     70,
+     63,
+     63
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi",
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 24397,
+  "expect": [
+   "tel:+15550100",
+   "Contact me on the other app: user_8842",
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "several",
+  "file": "several-10.png",
+  "name": "several-10",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     40,
+     50,
+     63,
+     63
+    ],
+    [
+     69,
+     389,
+     71,
+     71
+    ],
+    [
+     493,
+     73,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100",
+    "https://example.com/join?ref=4417",
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 21,
+   "rects": [
+    [
+     40,
+     50,
+     63,
+     63
+    ],
+    [
+     69,
+     389,
+     71,
+     71
+    ],
+    [
+     493,
+     73,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100",
+    "https://example.com/join?ref=4417",
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 1280602,
+  "expect": [
+   "Contact me on the other app: user_8842",
+   "https://example.com/join?ref=4417",
+   "https://t.me/+AbCdEfGh1234",
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "several",
+  "file": "several-11.png",
+  "name": "several-11",
+  "rust": {
+   "passes": 27,
+   "rects": [
+    [
+     487,
+     67,
+     58,
+     58
+    ],
+    [
+     73,
+     393,
+     91,
+     92
+    ],
+    [
+     43,
+     53,
+     116,
+     116
+    ],
+    [
+     513,
+     413,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234",
+    "Contact me on the other app: user_8842",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 27,
+   "rects": [
+    [
+     487,
+     67,
+     58,
+     58
+    ],
+    [
+     73,
+     393,
+     91,
+     92
+    ],
+    [
+     43,
+     53,
+     116,
+     116
+    ],
+    [
+     513,
+     413,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234",
+    "Contact me on the other app: user_8842",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "bytes": 2736,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "combined",
+  "file": "combined-0.png",
+  "name": "combined-0",
+  "rust": {
+   "passes": 17,
+   "rects": [
+    [
+     13,
+     13,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched",
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 17,
+   "rects": [
+    [
+     13,
+     13,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched",
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2033,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "combined",
+  "file": "combined-1.png",
+  "name": "combined-1",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 152844,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "combined",
+  "file": "combined-2.png",
+  "name": "combined-2",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     78,
+     78,
+     185,
+     185
+    ]
+   ],
+   "steps": [
+    [
+     "thresholded"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     78,
+     78,
+     185,
+     185
+    ]
+   ],
+   "steps": [
+    [
+     "thresholded"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2055,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "combined",
+  "file": "combined-3.png",
+  "name": "combined-3",
+  "rust": {
+   "passes": 27,
+   "rects": [
+    [
+     46,
+     36,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "inverted",
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 27,
+   "rects": [
+    [
+     46,
+     36,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "inverted",
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 18575,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "combined",
+  "file": "combined-4.png",
+  "name": "combined-4",
+  "rust": {
+   "passes": 17,
+   "rects": [
+    [
+     16,
+     16,
+     85,
+     85
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 17,
+   "rects": [
+    [
+     16,
+     16,
+     85,
+     85
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 60232,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "combined",
+  "file": "combined-5.png",
+  "name": "combined-5",
+  "rust": {
+   "passes": 41,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 41,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2736,
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "family": "combined",
+  "file": "combined-6.png",
+  "name": "combined-6",
+  "rust": {
+   "passes": 17,
+   "rects": [
+    [
+     13,
+     13,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched",
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 17,
+   "rects": [
+    [
+     13,
+     13,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched",
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2033,
+  "expect": [
+   "https://t.me/+AbCdEfGh1234"
+  ],
+  "family": "combined",
+  "file": "combined-7.png",
+  "name": "combined-7",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh1234"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 154033,
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "family": "combined",
+  "file": "combined-8.png",
+  "name": "combined-8",
+  "rust": {
+   "passes": 35,
+   "rects": [
+    [
+     78,
+     77,
+     185,
+     185
+    ]
+   ],
+   "steps": [
+    [
+     "thresholded"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 35,
+   "rects": [
+    [
+     78,
+     77,
+     185,
+     185
+    ]
+   ],
+   "steps": [
+    [
+     "thresholded"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 2055,
+  "expect": [
+   "mailto:deals@example.org?subject=Hi"
+  ],
+  "family": "combined",
+  "file": "combined-9.png",
+  "name": "combined-9",
+  "rust": {
+   "passes": 27,
+   "rects": [
+    [
+     46,
+     36,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "inverted",
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 27,
+   "rects": [
+    [
+     46,
+     36,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "inverted",
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org?subject=Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 18575,
+  "expect": [
+   "tel:+15550100"
+  ],
+  "family": "combined",
+  "file": "combined-10.png",
+  "name": "combined-10",
+  "rust": {
+   "passes": 17,
+   "rects": [
+    [
+     16,
+     16,
+     85,
+     85
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 17,
+   "rects": [
+    [
+     16,
+     16,
+     85,
+     85
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "bytes": 60122,
+  "expect": [
+   "Contact me on the other app: user_8842"
+  ],
+  "family": "combined",
+  "file": "combined-11.png",
+  "name": "combined-11",
+  "rust": {
+   "passes": 41,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "rust_default": {
+   "passes": 41,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "Contact me on the other app: user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ }
+]

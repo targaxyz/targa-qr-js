@@ -1,0 +1,2925 @@
+[
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "plain-png.png",
+  "name": "plain-png",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "plain-jpeg.jpg",
+  "name": "plain-jpeg",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "plain-gif.gif",
+  "name": "plain-gif",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "plain-webp.webp",
+  "name": "plain-webp",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://t.me/+AbCdEfGh"
+  ],
+  "file": "label-0.png",
+  "label": "link",
+  "name": "label-0",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://t.me/+AbCdEfGh"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "t.me/+AbCdEfGh"
+  ],
+  "file": "label-1.png",
+  "label": "link",
+  "name": "label-1",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "t.me/+AbCdEfGh"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "mailto:deals@example.org"
+  ],
+  "file": "label-2.png",
+  "label": "email",
+  "name": "label-2",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "mailto:deals@example.org"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "MATMSG:TO:deals@example.org;SUB:Offer;BODY:Write me;;"
+  ],
+  "file": "label-3.png",
+  "label": "email",
+  "name": "label-3",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     132,
+     132
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "MATMSG:TO:deals@example.org;SUB:Offer;BODY:Write me;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "tel:+15550100"
+  ],
+  "file": "label-4.png",
+  "label": "phone",
+  "name": "label-4",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "SMSTO:+15550100:Hi"
+  ],
+  "file": "label-5.png",
+  "label": "phone",
+  "name": "label-5",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "SMSTO:+15550100:Hi"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+  ],
+  "file": "label-6.png",
+  "label": "wifi",
+  "name": "label-6",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "BEGIN:VCARD\nVERSION:3.0\nFN:Jo Doe\nTEL:+15550100\nEND:VCARD"
+  ],
+  "file": "label-7.png",
+  "label": "contact_card",
+  "name": "label-7",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     132,
+     132
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "BEGIN:VCARD\nVERSION:3.0\nFN:Jo Doe\nTEL:+15550100\nEND:VCARD"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "MECARD:N:Doe,Jo;TEL:+15550100;;"
+  ],
+  "file": "label-8.png",
+  "label": "contact_card",
+  "name": "label-8",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "MECARD:N:Doe,Jo;TEL:+15550100;;"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "Add me on the other app: jo_8842"
+  ],
+  "file": "label-9.png",
+  "label": "text",
+  "name": "label-9",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Add me on the other app: jo_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "inverted-white-on-black.png",
+  "name": "inverted-white-on-black",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "inverted-cream-on-navy.png",
+  "name": "inverted-cream-on-navy",
+  "rust": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "small-in-large-1500x1100.jpg",
+  "module": 3,
+  "name": "small-in-large-1500x1100",
+  "pasted": [
+   1000,
+   220,
+   105,
+   105
+  ],
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     1010,
+     230,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "small-in-large-2600x1900.jpg",
+  "module": 3,
+  "name": "small-in-large-2600x1900",
+  "pasted": [
+   1733,
+   380,
+   105,
+   105
+  ],
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     1743,
+     389,
+     87,
+     88
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "small-in-large-3600x2700.jpg",
+  "module": 4,
+  "name": "small-in-large-3600x2700",
+  "pasted": [
+   2400,
+   540,
+   140,
+   140
+  ],
+  "rust": {
+   "passes": 38,
+   "rects": [
+    [
+     2414,
+     554,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "downscaled"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "low-contrast-110-140.png",
+  "gap": 30,
+  "name": "low-contrast-110-140",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "low-contrast-60-78.png",
+  "gap": 18,
+  "name": "low-contrast-60-78",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "low-contrast-200-214.png",
+  "gap": 14,
+  "name": "low-contrast-200-214",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "low-contrast-128-138.png",
+  "gap": 10,
+  "name": "low-contrast-128-138",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "coloured-0.png",
+  "name": "coloured-0",
+  "rust": {
+   "passes": 33,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "coloured-1.png",
+  "name": "coloured-1",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "coloured-2.png",
+  "name": "coloured-2",
+  "rust": {
+   "passes": 35,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "coloured-3.png",
+  "name": "coloured-3",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "contrast_stretched"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "coloured-4.png",
+  "name": "coloured-4",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "colour_channel"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "coloured-5.png",
+  "name": "coloured-5",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "logo-0.png",
+  "name": "logo-0",
+  "rust": {
+   "passes": 37,
+   "rects": [
+    [
+     21,
+     21,
+     165,
+     165
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "logo-1.png",
+  "name": "logo-1",
+  "rust": {
+   "passes": 37,
+   "rects": [
+    [
+     21,
+     21,
+     165,
+     165
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "logo-2.png",
+  "name": "logo-2",
+  "rust": {
+   "passes": 37,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "logo-3.png",
+  "name": "logo-3",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     21,
+     21,
+     145,
+     145
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-90.png",
+  "name": "rotated-90",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     18,
+     18,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-180.png",
+  "name": "rotated-180",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     18,
+     18,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-270.png",
+  "name": "rotated-270",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     18,
+     18,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-3.png",
+  "name": "rotated-3",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     19,
+     18,
+     122,
+     122
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-8.png",
+  "name": "rotated-8",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     20,
+     20,
+     131,
+     131
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-15.png",
+  "name": "rotated-15",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     21,
+     21,
+     143,
+     142
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-30.png",
+  "name": "rotated-30",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     24,
+     24,
+     158,
+     158
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-45.png",
+  "name": "rotated-45",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     24,
+     24,
+     165,
+     165
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "rotated-77.png",
+  "name": "rotated-77",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     21,
+     21,
+     139,
+     139
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "sheared-0.png",
+  "name": "sheared-0",
+  "rust": {
+   "passes": 27,
+   "rects": [
+    [
+     18,
+     17,
+     128,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "sheared-1.png",
+  "name": "sheared-1",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     20,
+     16,
+     139,
+     117
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "sheared-2.png",
+  "name": "sheared-2",
+  "rust": {
+   "passes": 27,
+   "rects": [
+    [
+     21,
+     17,
+     151,
+     115
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "sheared-turned-on-photo.png",
+  "name": "sheared-turned-on-photo",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     167,
+     131,
+     115,
+     142
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "blurred-4-1.png",
+  "name": "blurred-4-1",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     16,
+     116,
+     117
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "blurred-6-2.png",
+  "name": "blurred-6-2",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     24,
+     25,
+     175,
+     174
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "blurred-8-3.png",
+  "name": "blurred-8-3",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     33,
+     33,
+     232,
+     231
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "blurred-8-2.png",
+  "name": "blurred-8-2",
+  "rust": {
+   "passes": 25,
+   "rects": [
+    [
+     33,
+     33,
+     232,
+     232
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "jpeg-3-q10.jpg",
+  "name": "jpeg-3-q10",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     102,
+     83,
+     88,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "jpeg-4-q5.jpg",
+  "name": "jpeg-4-q5",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     107,
+     87,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "jpeg-2-q20.jpg",
+  "name": "jpeg-2-q20",
+  "rust": {
+   "passes": 34,
+   "rects": [
+    [
+     99,
+     79,
+     58,
+     58
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "jpeg-3-q3.jpg",
+  "name": "jpeg-3-q3",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     102,
+     83,
+     87,
+     86
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "no-margin.png",
+  "name": "no-margin",
+  "rust": {
+   "passes": 14,
+   "rects": [
+    [
+     1,
+     1,
+     114,
+     114
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "one-module-margin.png",
+  "name": "one-module-margin",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     5,
+     5,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "no-margin-dark-banner.png",
+  "name": "no-margin-dark-banner",
+  "pasted": [
+   60,
+   20,
+   116,
+   116
+  ],
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     61,
+     21,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "no-margin-inverted-light-page.png",
+  "name": "no-margin-inverted-light-page",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     31,
+     31,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted",
+     "cropped_region",
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "tiny-3.png",
+  "name": "tiny-3",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     9,
+     9,
+     58,
+     58
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "tiny-3.6.png",
+  "name": "tiny-3.6",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     7,
+     7,
+     48,
+     48
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "tiny-4.2.png",
+  "name": "tiny-4.2",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     6,
+     6,
+     41,
+     41
+    ]
+   ],
+   "steps": [
+    [
+     "quiet_zone_added"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/a",
+   "tel:+15550100"
+  ],
+  "file": "several-2.png",
+  "name": "several-2",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     30,
+     30,
+     75,
+     75
+    ],
+    [
+     443,
+     43,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/a",
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/a",
+   "tel:+15550100",
+   "WIFI:T:WPA;S:Net;P:pw;;"
+  ],
+  "file": "several-3.png",
+  "name": "several-3",
+  "rust": {
+   "passes": 26,
+   "rects": [
+    [
+     30,
+     30,
+     75,
+     75
+    ],
+    [
+     54,
+     344,
+     96,
+     95
+    ],
+    [
+     443,
+     43,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/a",
+    "WIFI:T:WPA;S:Net;P:pw;;",
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "expect": [
+   "https://example.com/a",
+   "tel:+15550100",
+   "WIFI:T:WPA;S:Net;P:pw;;",
+   "plain words"
+  ],
+  "file": "several-4.png",
+  "name": "several-4",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     30,
+     30,
+     75,
+     75
+    ],
+    [
+     54,
+     344,
+     96,
+     95
+    ],
+    [
+     453,
+     353,
+     84,
+     84
+    ],
+    [
+     443,
+     43,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ],
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/a",
+    "WIFI:T:WPA;S:Net;P:pw;;",
+    "plain words",
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "code_w": 111,
+  "expect": [
+   "https://example.com/join?ref=4417",
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "same-code-twice.png",
+  "name": "same-code-twice",
+  "rust": {
+   "passes": 22,
+   "rects": [
+    [
+     23,
+     33,
+     87,
+     87
+    ],
+    [
+     164,
+     33,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417",
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "same-code-once.png",
+  "name": "same-code-once",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     13,
+     13,
+     87,
+     87
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "first",
+   "second"
+  ],
+  "file": "two-codes.png",
+  "name": "two-codes",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     27,
+     27,
+     84,
+     84
+    ],
+    [
+     377,
+     27,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ],
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "first",
+    "second"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "binary-payload.png",
+  "name": "binary-payload",
+  "payload": [
+   255,
+   254,
+   32,
+   98,
+   105,
+   110,
+   97,
+   114,
+   121,
+   32,
+   0,
+   1,
+   2,
+   32,
+   112,
+   97,
+   121,
+   108,
+   111,
+   97,
+   100,
+   32,
+   195
+  ],
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "�� binary \u0000\u0001\u0002 payload �"
+   ],
+   "timed_out": false
+  },
+  "text": "�� binary \u0000\u0001\u0002 payload �",
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "latin1-payload.png",
+  "name": "latin1-payload",
+  "payload": [
+   99,
+   97,
+   102,
+   233,
+   32,
+   97,
+   116,
+   32,
+   53
+  ],
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     13,
+     13,
+     63,
+     63
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "caf� at 5"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "Привет, напиши мне: @user_8842"
+  ],
+  "file": "script-0.png",
+  "name": "script-0",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     132,
+     132
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "Привет, напиши мне: @user_8842"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "加我微信 abc12345"
+  ],
+  "file": "script-1.png",
+  "name": "script-1",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     100,
+     100
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "加我微信 abc12345"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://пример.рф/вход"
+  ],
+  "file": "script-2.png",
+  "name": "script-2",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://пример.рф/вход"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "🙂 emoji"
+  ],
+  "file": "script-3.png",
+  "name": "script-3",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "🙂 emoji"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "a"
+  ],
+  "file": "version-1.png",
+  "name": "version-1",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     13,
+     13,
+     63,
+     63
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "a"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "abcdefghijklmnopqrst"
+  ],
+  "file": "version-20.png",
+  "name": "version-20",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     13,
+     13,
+     75,
+     75
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "abcdefghijklmnopqrst"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefgh"
+  ],
+  "file": "version-60.png",
+  "name": "version-60",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     13,
+     13,
+     99,
+     99
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefgh"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrst"
+  ],
+  "file": "version-150.png",
+  "name": "version-150",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     13,
+     13,
+     135,
+     135
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrst"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghij"
+  ],
+  "file": "version-400.png",
+  "name": "version-400",
+  "rust": {
+   "passes": 31,
+   "rects": [
+    [
+     13,
+     13,
+     207,
+     207
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghij"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnop"
+  ],
+  "file": "version-900.png",
+  "name": "version-900",
+  "rust": {
+   "passes": 32,
+   "rects": [
+    [
+     13,
+     13,
+     303,
+     303
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnop"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "transparent-0.png",
+  "name": "transparent-0",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "transparent-255.png",
+  "name": "transparent-255",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "first frame"
+  ],
+  "file": "animated.gif",
+  "name": "animated",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "first frame"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "grey-png.png",
+  "name": "grey-png",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "16-bit-png.png",
+  "name": "16-bit-png",
+  "rust": {
+   "passes": 24,
+   "rects": [
+    [
+     17,
+     17,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "large-24px-modules.png",
+  "name": "large-24px-modules",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     97,
+     97,
+     696,
+     696
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "side": 888,
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/join?ref=4417"
+  ],
+  "file": "luma-photo-grey.png",
+  "name": "luma-photo-grey",
+  "rust": {
+   "passes": 18,
+   "rects": [
+    [
+     217,
+     167,
+     116,
+     116
+    ]
+   ],
+   "steps": [
+    [
+     "inverted"
+    ]
+   ],
+   "texts": [
+    "https://example.com/join?ref=4417"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "no-code-0.png",
+  "name": "no-code-0",
+  "rust": {
+   "passes": 21,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "no-code-1.png",
+  "name": "no-code-1",
+  "rust": {
+   "passes": 21,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "no-code-2.png",
+  "name": "no-code-2",
+  "rust": {
+   "passes": 14,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "no-code-3.png",
+  "name": "no-code-3",
+  "rust": {
+   "passes": 18,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "no-code-4.png",
+  "name": "no-code-4",
+  "rust": {
+   "passes": 28,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "expect": [],
+  "file": "no-code-5.png",
+  "name": "no-code-5",
+  "rust": {
+   "passes": 32,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": false
+ },
+ {
+  "expect": [
+   "hello"
+  ],
+  "file": "hello.png",
+  "name": "hello",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "hello"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "tel:+15550100"
+  ],
+  "file": "tel.png",
+  "name": "tel",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     17,
+     17,
+     84,
+     84
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "tel:+15550100"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com/x"
+  ],
+  "file": "sheet-cell.png",
+  "name": "sheet-cell",
+  "rust": {
+   "passes": 15,
+   "rects": [
+    [
+     5,
+     5,
+     50,
+     50
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com/x"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "white-8x8.png",
+  "name": "white-8x8",
+  "rust": {
+   "passes": 14,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "bomb-6000.png",
+  "name": "bomb-6000",
+  "rust": {
+   "error": "the image is 6000 by 6000 pixels, over the limit of 25000000 pixels"
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "wide-jpeg.jpg",
+  "name": "wide-jpeg",
+  "rust": {
+   "passes": 13,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "wide-gif.gif",
+  "name": "wide-gif",
+  "rust": {
+   "passes": 13,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "wide-webp.webp",
+  "name": "wide-webp",
+  "rust": {
+   "passes": 13,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com"
+  ],
+  "file": "broken-base-png.png",
+  "name": "broken-base-png",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     15,
+     13,
+     50,
+     50
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com"
+  ],
+  "file": "broken-base-jpeg.jpg",
+  "name": "broken-base-jpeg",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     15,
+     13,
+     50,
+     50
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com"
+  ],
+  "file": "broken-base-gif.gif",
+  "name": "broken-base-gif",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     15,
+     13,
+     50,
+     50
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [
+   "https://example.com"
+  ],
+  "file": "broken-base-webp.webp",
+  "name": "broken-base-webp",
+  "rust": {
+   "passes": 21,
+   "rects": [
+    [
+     15,
+     13,
+     50,
+     50
+    ]
+   ],
+   "steps": [
+    [
+     "decoded_directly"
+    ]
+   ],
+   "texts": [
+    "https://example.com"
+   ],
+   "timed_out": false
+  },
+  "committed": true
+ },
+ {
+  "expect": [],
+  "file": "blank-4000x3000.png",
+  "name": "blank-4000x3000",
+  "rust": {
+   "passes": 32,
+   "rects": [],
+   "steps": [],
+   "texts": [],
+   "timed_out": false
+  },
+  "committed": true
+ }
+]

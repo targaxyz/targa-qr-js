@@ -1,0 +1,41 @@
+# targa-qr (JavaScript / TypeScript)
+
+> JavaScript library that reads the QR codes in avatars and uploaded images and labels what each one carries: link, email, phone, wifi, contact_card or text. Prepares hard images (inverted, coloured, low-contrast, tiny, no margin, small code in a large photo) before decoding with zxing-cpp (WebAssembly, via zxing-wasm), and has safety limits for untrusted uploads: a time budget per call, file size and pixel limits checked on the header before decoding. ES modules, TypeScript types, MIT. Node.js 18+, Deno, Bun, browsers. Install: `npm install targa-qr`. Import: `import { scan, scanWith, scanLuma, scanImageData } from "targa-qr"`. Same behaviour as the Rust crate targa-qr.
+
+## When to use it
+
+- A chat app, dating app, job board or marketplace wants to check the links and contact details hidden in QR codes in profile pictures and posted images.
+- Images come from strangers: a crafted image must not stall the server (time budget, header-checked limits, decompression bombs refused).
+- You need several codes per image, light-on-dark codes, coloured codes or codes with a logo read, not only clean ones.
+
+It reads QR codes only (no other barcodes) and does not judge what they say.
+
+## API
+
+- `scan(bytes) -> Promise<Report>`: an image file (PNG, JPEG, GIF; WebP where the platform decodes it) as Uint8Array or ArrayBuffer, default options.
+- `scanWith(bytes, options) -> Promise<Report>`: options `{ timeBudget = 250 (ms), maxEncodedBytes = 16 MiB, maxPixels = 25e6, maxSide = 1280, oversize = "downscale" | "reject", maxCodes = 16, decodeImage? }`.
+- `scanLuma(width, height, luma, options?)`: one grey byte per pixel.
+- `scanImageData({ width, height, data }, options?)`: RGBA pixels, e.g. a canvas ImageData.
+- `Report`: `{ findings, codes, timedOut, passes }`. A finding: `{ kind: "qr_code", label, value, confidence: "high" | "medium", reasons: [{ code, detail }] }`; reason codes say which preparation was needed (`decoded_directly`, `inverted`, `colour_channel`, `downscaled`, `cropped_region`, ...).
+- `report.codes[i]`: `QrCode` with `payload` (Uint8Array), `text`, `bounds`, `steps`, `label()`, `rect()`, `isLossy()`, `finding()`.
+- Errors: rejects with `QrError` whose `code` is `encoded_too_large`, `too_many_pixels`, `side_too_long`, `unsupported_format`, `undecodable` or `bad_dimensions`. No code in the image is an empty report, not an error.
+- `loadDecoder({ wasmUrl })`: serve zxing_reader.wasm yourself in browsers (default: jsDelivr CDN; Node.js reads it from node_modules).
+
+## Examples
+
+```js
+import { scan, scanWith } from "targa-qr";
+
+const report = await scan(bytes);
+for (const f of report.findings) console.log(f.label, f.value); // link https://t.me/+AbCdEf
+
+// An avatar check: quick, one code is enough, nothing large.
+const quick = await scanWith(bytes, { timeBudget: 60, maxCodes: 1, maxPixels: 4_000_000, oversize: "reject" });
+```
+
+## Links
+
+- Source: https://github.com/targaxyz/targa-qr-js
+- Rust version: https://github.com/targaxyz/targa-qr-rs
+- More open-source tools: https://targa.dev/developers
+- Built and used by Targa: https://targa.dev

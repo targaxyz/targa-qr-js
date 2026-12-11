@@ -1,0 +1,41 @@
+{
+  "name": "targa-qr",
+  "version": "0.1.0",
+  "description": "Read the QR codes in avatars and posted images, so a platform can check the links and contact details they carry. Image preparation for hard codes, and limits that make it safe on untrusted uploads. Node.js and browsers.",
+  "keywords": ["qrcode", "qr-code", "qr-scanner", "barcode", "zxing", "wasm", "spam", "anti-spam", "scam", "moderation", "trust-safety", "image"],
+  "homepage": "https://targa.dev/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/targaxyz/targa-qr-js.git"
+  },
+  "bugs": "https://github.com/targaxyz/targa-qr-js/issues",
+  "license": "MIT",
+  "author": "Targa (https://targa.dev)",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "imports": {
+    "#wasm": {
+      "node": "./src/wasm-node.js",
+      "default": "./src/wasm-web.js"
+    }
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "files": ["src", "llms.txt"],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "targa-finding": "^0.1.0",
+    "zxing-wasm": "^3.1.9"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
