@@ -172,9 +172,10 @@ A large image is searched as a smaller copy first, then at full size and in
 windows. A code read by several passes is reported once, with the steps of
 the first pass that read it. Several codes in one image are all reported.
 
-Measured on the Rust crate's 144 generated hard images, twelve in each of
-twelve kinds of difficulty (`test/hard-set.test.js`; the repository holds
-the 114 smaller ones, see Development for all 144):
+Measured on the 144 hard images of
+[targa-testdata](https://github.com/targaxyz/targa-testdata) (`qr/`), twelve
+in each of twelve kinds of difficulty, the same bytes the Rust crate's
+generator makes (`test/hard-set.test.js`; see Development):
 
 | Images | Count | Rust, 250 ms | Rust, 3 s | JavaScript, 250 ms | JavaScript, 3 s |
 |---|---|---|---|---|---|
@@ -338,15 +339,24 @@ reading uses the platform's `DecompressionStream`.
 
 ```sh
 npm install
+python3 ../targa-testdata/tools/sync.py . --repo targa-qr-js   # the 144 hard images
 npm test
-TARGA_QR_HARD_SET=/tmp/targa-qr-fixtures npm test   # all 144 hard images
 ```
+
+The hard-set test reads the images from `test/data/qr/`, where targa-testdata's
+`tools/sync.py` puts them (33 MB, so `test/data/qr/images/` is not
+committed; `hard_set.json` is), else from `TARGA_QR_HARD_SET` (a
+targa-testdata `qr/` folder) or a targa-testdata checkout next to this
+repository, else from the 114 smaller images committed in
+`test/fixtures/hard/`. What the Rust crate reads in each image is in
+`test/fixtures/hard.json`.
 
 `test/fixtures/` holds images written by `scripts/make-fixtures`, a small
 Rust program that runs the Rust crate's own image generator and records what
 the Rust crate reads in each (`cargo run --release -- /tmp/targa-qr-fixtures`
 there, with a checkout of targa-qr-rs next to this repository, then
-`node scripts/pick-fixtures.mjs /tmp/targa-qr-fixtures`). The variants in
+`node scripts/pick-fixtures.mjs /tmp/targa-qr-fixtures`). Its hard images
+are byte for byte those of targa-testdata. The variants in
 `test/fixtures/formats/` and the `jpeg-3-q10-*` files were made from those
 with Pillow and jpegtran (progressive, restart markers, grey, CMYK).
 

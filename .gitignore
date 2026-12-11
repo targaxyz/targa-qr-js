@@ -1,3 +1,5 @@
 node_modules/
 *.tgz
 .DS_Store
+# 33 MB of images from targa-testdata (tools/sync.py); the JSON is committed.
+test/data/qr/images/

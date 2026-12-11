@@ -1,0 +1,1757 @@
+{
+ "about": "Generated hard images, each with the QR payloads a reader must find in it. An image counts as read when every payload in `expect` is read, and nothing that is not in `expect` may be read. Twelve families of twelve images: inverted, small_in_large, tiny_modules, low_contrast, coloured, logo, rotated, blurred, jpeg, no_quiet_zone, several, combined. Exported byte for byte from the generator in targa-qr-rs tests/common/mod.rs (seed 20261211). `file` is relative to this file.",
+ "cases": [
+  {
+   "name": "inverted-0",
+   "family": "inverted",
+   "file": "images/inverted-0.png",
+   "format": "png",
+   "width": 111,
+   "height": 111,
+   "sha256": "58a68dd7d862b3a7243d4b043b3baf8928dddb539f21d99c6d3edbbc45cb9496",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "inverted-1",
+   "family": "inverted",
+   "file": "images/inverted-1.png",
+   "format": "png",
+   "width": 132,
+   "height": 132,
+   "sha256": "d34f16769bace48d2371b0560f541c37fd42affc13fb9cd5b3779ed965fa83da",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "inverted-2",
+   "family": "inverted",
+   "file": "images/inverted-2.png",
+   "format": "png",
+   "width": 185,
+   "height": 185,
+   "sha256": "646e6f4de11c452c359eb4b40a8af7f6c1a1e82fcbfbdf63edce434a3310192c",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "inverted-3",
+   "family": "inverted",
+   "file": "images/inverted-3.png",
+   "format": "png",
+   "width": 222,
+   "height": 222,
+   "sha256": "e708ebe0ab197ab2330ee59051a43a78242351a583d40475e859395b17f50e4c",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "inverted-4",
+   "family": "inverted",
+   "file": "images/inverted-4.png",
+   "format": "png",
+   "width": 87,
+   "height": 87,
+   "sha256": "7faad0dcc70f861e17084ec3e8c4c77878d61dc75d7d0ea3f4b2c773db616709",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "inverted-5",
+   "family": "inverted",
+   "file": "images/inverted-5.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "4bd489ed3aae5de00651d6464bd68e3535d833674ee78b20208ca5c9365b6eca",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "inverted-6",
+   "family": "inverted",
+   "file": "images/inverted-6.png",
+   "format": "png",
+   "width": 345,
+   "height": 305,
+   "sha256": "1d77ba6b30e92ec01574fadc019eef8174f6c7041ff468d9fc1aca9b3a1d826c",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "inverted-7",
+   "family": "inverted",
+   "file": "images/inverted-7.png",
+   "format": "png",
+   "width": 358,
+   "height": 318,
+   "sha256": "b47c81a19c5097d1933d9e91a9d9187599dd0ed0992ff93a202e579edea97e18",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "inverted-8",
+   "family": "inverted",
+   "file": "images/inverted-8.png",
+   "format": "png",
+   "width": 271,
+   "height": 231,
+   "sha256": "79acc12ee882415ce34db9949e0ff23164731398589c94c1adb74267f9d05da3",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "inverted-9",
+   "family": "inverted",
+   "file": "images/inverted-9.png",
+   "format": "png",
+   "width": 308,
+   "height": 268,
+   "sha256": "5150a454ce7b45895719bff51074978affc0dc9c8c0a7d1d4ca409ed8d9dfae4",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "inverted-10",
+   "family": "inverted",
+   "file": "images/inverted-10.png",
+   "format": "png",
+   "width": 305,
+   "height": 265,
+   "sha256": "1bf93c3c1dfea20a46ffc22fbe4ad891a477e014d489ad943d3cd889f3a98497",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "inverted-11",
+   "family": "inverted",
+   "file": "images/inverted-11.png",
+   "format": "png",
+   "width": 382,
+   "height": 342,
+   "sha256": "1d27b6fe502109a4922748500accbef65a358671d15416552740bee882825ce8",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "small-0",
+   "family": "small_in_large",
+   "file": "images/small-0.jpg",
+   "format": "jpeg",
+   "width": 1600,
+   "height": 1200,
+   "sha256": "265ebc85d8d4a9ee6fd1d354da81a05519d30959c30e58157f2ba133b4c4c16a",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "small-1",
+   "family": "small_in_large",
+   "file": "images/small-1.jpg",
+   "format": "jpeg",
+   "width": 1200,
+   "height": 1600,
+   "sha256": "d3d483ba5aafb67b0f9d86e8056c441c13cf22be3307d6a57a82acf8b699875d",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "small-2",
+   "family": "small_in_large",
+   "file": "images/small-2.jpg",
+   "format": "jpeg",
+   "width": 2400,
+   "height": 1800,
+   "sha256": "ff0426f756cc04ff4921ef802ab577920384b15e493bcf9083b78a03411bce3d",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "small-3",
+   "family": "small_in_large",
+   "file": "images/small-3.jpg",
+   "format": "jpeg",
+   "width": 3000,
+   "height": 2000,
+   "sha256": "1d41e07c263745c06a0a0035add72d09ab9f8c62761fd79b64fe4ec74b6422c2",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "small-4",
+   "family": "small_in_large",
+   "file": "images/small-4.jpg",
+   "format": "jpeg",
+   "width": 4000,
+   "height": 3000,
+   "sha256": "74b20643c7b7d67ce70b28904e7a43382c54a7a671644dd092c1ccdd6ec34f6b",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "small-5",
+   "family": "small_in_large",
+   "file": "images/small-5.jpg",
+   "format": "jpeg",
+   "width": 2000,
+   "height": 3000,
+   "sha256": "c154857136a54ad2321b8f40909d5d693ae8b7c1f42b3ff6133a8c4a26059a02",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "small-6",
+   "family": "small_in_large",
+   "file": "images/small-6.jpg",
+   "format": "jpeg",
+   "width": 1600,
+   "height": 1200,
+   "sha256": "1d4b99bef256fe6cd76f68b695b7b3d799444b019a177e49283c0861736257b8",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "small-7",
+   "family": "small_in_large",
+   "file": "images/small-7.jpg",
+   "format": "jpeg",
+   "width": 1200,
+   "height": 1600,
+   "sha256": "39d594031fba247da26dc63d2aad00892fffc3b0fed944c49a78a3d877bc79d7",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "small-8",
+   "family": "small_in_large",
+   "file": "images/small-8.jpg",
+   "format": "jpeg",
+   "width": 2400,
+   "height": 1800,
+   "sha256": "2470e21a9f7aac7606ae5d5ba089ba5ba80d4349ef241df2b7d764ca3b4a0794",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "small-9",
+   "family": "small_in_large",
+   "file": "images/small-9.jpg",
+   "format": "jpeg",
+   "width": 3000,
+   "height": 2000,
+   "sha256": "24b4b7e32691eed8bcf72453002b9bf28c688ca0b506fd3a9636288e54652b67",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "small-10",
+   "family": "small_in_large",
+   "file": "images/small-10.jpg",
+   "format": "jpeg",
+   "width": 4000,
+   "height": 3000,
+   "sha256": "093535f91677dd7b28d5ff16d2471c1e34b95c88ec65c3e06f30a76f8e983b1c",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "small-11",
+   "family": "small_in_large",
+   "file": "images/small-11.jpg",
+   "format": "jpeg",
+   "width": 2000,
+   "height": 3000,
+   "sha256": "3bf631c6501dcd376a99a2e0764e8cfbc4514919d073ac156edebabe8898d148",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "tiny-0",
+   "family": "tiny_modules",
+   "file": "images/tiny-0.png",
+   "format": "png",
+   "width": 135,
+   "height": 112,
+   "sha256": "bd25db698c1879ecdd6956781ff9cc0d8574cd932297ad91f0709fe8eb925a52",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "tiny-1",
+   "family": "tiny_modules",
+   "file": "images/tiny-1.png",
+   "format": "png",
+   "width": 115,
+   "height": 94,
+   "sha256": "a269ef4808ffcb2677493463220595b888e6790d443d8a881db4c72ab1de6422",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "tiny-2",
+   "family": "tiny_modules",
+   "file": "images/tiny-2.png",
+   "format": "png",
+   "width": 110,
+   "height": 90,
+   "sha256": "0683294e792d722c3bd75965a71cd8640c6d34768c8dfe3ab1870b24c5f8154f",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "tiny-3",
+   "family": "tiny_modules",
+   "file": "images/tiny-3.png",
+   "format": "png",
+   "width": 100,
+   "height": 83,
+   "sha256": "245d1ca3628d83b263fe9ee7e866cebb22335d956d0d54c84cfa66ec79e251b5",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "tiny-4",
+   "family": "tiny_modules",
+   "file": "images/tiny-4.png",
+   "format": "png",
+   "width": 121,
+   "height": 98,
+   "sha256": "8efdf8ceb0f76a50d545868faaa4ba701dc1185536bf74317cf7f1498081a510",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "tiny-5",
+   "family": "tiny_modules",
+   "file": "images/tiny-5.png",
+   "format": "png",
+   "width": 121,
+   "height": 100,
+   "sha256": "b1d5afa61aebbc6de13132060d77bd2a80bcf02a2af710b8b868049a2e285326",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "tiny-6",
+   "family": "tiny_modules",
+   "file": "images/tiny-6.png",
+   "format": "png",
+   "width": 110,
+   "height": 90,
+   "sha256": "46ab92c88d1d8419b0034f24092e32129f6e53ce0d44ed695fd8906e53f041f4",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "tiny-7",
+   "family": "tiny_modules",
+   "file": "images/tiny-7.png",
+   "format": "png",
+   "width": 95,
+   "height": 77,
+   "sha256": "ab8574706273edb4fad6edbac1a913c91cd39e8448d2e9a75a64c4d0cf839464",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "tiny-8",
+   "family": "tiny_modules",
+   "file": "images/tiny-8.png",
+   "format": "png",
+   "width": 135,
+   "height": 112,
+   "sha256": "ed0816c96ff49e639d1f88b023e1cb649634d1192bab11d45465a494b3d04529",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "tiny-9",
+   "family": "tiny_modules",
+   "file": "images/tiny-9.png",
+   "format": "png",
+   "width": 121,
+   "height": 100,
+   "sha256": "7eff4acadd8696a8af9938312e6dd4d3538d6c950c6b99b2f65100afd2532ebf",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "tiny-10",
+   "family": "tiny_modules",
+   "file": "images/tiny-10.png",
+   "format": "png",
+   "width": 98,
+   "height": 79,
+   "sha256": "c0e3b46438e0f084a5a072dcdc82a7df2dfdc131bf251e5ce826ddfd102512e0",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "tiny-11",
+   "family": "tiny_modules",
+   "file": "images/tiny-11.png",
+   "format": "png",
+   "width": 100,
+   "height": 83,
+   "sha256": "400302e35bfc6c952752f567e979ec9d575619eb07901691e1154890a0463f92",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "low-contrast-0",
+   "family": "low_contrast",
+   "file": "images/low-contrast-0.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "b7260a4c6c7618ceadcac41e5d5d791fa4483947a0036d3fa5b0f939abb00da0",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "low-contrast-1",
+   "family": "low_contrast",
+   "file": "images/low-contrast-1.png",
+   "format": "png",
+   "width": 132,
+   "height": 132,
+   "sha256": "0c3cda82b392abf0e102479fe79202f97c0f9584c6a93735d85ff00bdb8a0f43",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "low-contrast-2",
+   "family": "low_contrast",
+   "file": "images/low-contrast-2.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "0bee1d4eeb44f59a1543990206ec9635ae90acea9beb8b82e27dfc1f0b92fcb3",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "low-contrast-3",
+   "family": "low_contrast",
+   "file": "images/low-contrast-3.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "10d0ed7998bd421b1181455dfbe78309a9cbb39a0b0169b2b05780666e6f2a13",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "low-contrast-4",
+   "family": "low_contrast",
+   "file": "images/low-contrast-4.png",
+   "format": "png",
+   "width": 116,
+   "height": 116,
+   "sha256": "eaa2792b46b056f9d5c348540a669278db70708cb46547e41cf3f59ff317bc8a",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "low-contrast-5",
+   "family": "low_contrast",
+   "file": "images/low-contrast-5.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "a9cdde2b8ee60e7a45a7281aea9daed44686fae00addc31c086f49d9bb4df4e2",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "low-contrast-6",
+   "family": "low_contrast",
+   "file": "images/low-contrast-6.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "bd598c36c17f82cfaa42f3f55ec0e2c899e5e356b69004ae632a9dfb82e30c4a",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "low-contrast-7",
+   "family": "low_contrast",
+   "file": "images/low-contrast-7.png",
+   "format": "png",
+   "width": 132,
+   "height": 132,
+   "sha256": "d4a2117b48cd28d5046ace5cfdd9410fe7ff8b86e308d4b644af0a8b7249a809",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "low-contrast-8",
+   "family": "low_contrast",
+   "file": "images/low-contrast-8.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "b547a2f707b579290bfab5efdaff14b2d8a78dc608a0b632068e0b142ef97552",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "low-contrast-9",
+   "family": "low_contrast",
+   "file": "images/low-contrast-9.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "c0f9a4de26940065acfd57257e7ebe19dd2c5efdacf36f0eede120f62adae2a9",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "low-contrast-10",
+   "family": "low_contrast",
+   "file": "images/low-contrast-10.png",
+   "format": "png",
+   "width": 116,
+   "height": 116,
+   "sha256": "a0d7a51e523d3a34b1bd6619bb8f1c9769e60ade4df033b38bb95925109a8c29",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "low-contrast-11",
+   "family": "low_contrast",
+   "file": "images/low-contrast-11.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "64a6b673dd60911dadf535bc61b0f9702076881d728846bfd042a6bd54787004",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "coloured-0",
+   "family": "coloured",
+   "file": "images/coloured-0.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "600f7fcef57a1f0334652be9a21fcf2888b94d3d881febcc92b7ebedd5542c91",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "coloured-1",
+   "family": "coloured",
+   "file": "images/coloured-1.png",
+   "format": "png",
+   "width": 132,
+   "height": 132,
+   "sha256": "f3e03d66fc54caea82c34eab6cbcf743ba96144d17b149ac08b93aa136e2359b",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "coloured-2",
+   "family": "coloured",
+   "file": "images/coloured-2.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "434f67822bff3ccbb9d73f81da1a5db7b2a6f3811c9e8cd4b7f1f8e2448a2b8b",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "coloured-3",
+   "family": "coloured",
+   "file": "images/coloured-3.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "478e6cbd7f604c8361539875c8a40595008589078ec40cc3cca6836b0ec7cb09",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "coloured-4",
+   "family": "coloured",
+   "file": "images/coloured-4.png",
+   "format": "png",
+   "width": 116,
+   "height": 116,
+   "sha256": "a3f17e149f6a277e10b0278b2f6417a196d6fdb124d7b09724f38a03fe612a38",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "coloured-5",
+   "family": "coloured",
+   "file": "images/coloured-5.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "e313670fd31f979df4d88040d58a0b7713192d6688d2deb12cb5a052dd3e82ea",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "coloured-6",
+   "family": "coloured",
+   "file": "images/coloured-6.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "130c0bcf31776f875c682fdddcd5986dc3a22b164c6ad080f70ac46dfbd1c1fd",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "coloured-7",
+   "family": "coloured",
+   "file": "images/coloured-7.png",
+   "format": "png",
+   "width": 132,
+   "height": 132,
+   "sha256": "e04d293e172f4e12d8bafe759ab9241b5645846c1d7ffa9056565e689d8aafa9",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "coloured-8",
+   "family": "coloured",
+   "file": "images/coloured-8.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "59564d2efbe644657f2779ae9238a7f639962d471c89cbec9fa79cd59c24308b",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "coloured-9",
+   "family": "coloured",
+   "file": "images/coloured-9.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "4ac086cec1186c7de045500803708494593eb54c5d9314980f453f70c00c4a41",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "coloured-10",
+   "family": "coloured",
+   "file": "images/coloured-10.png",
+   "format": "png",
+   "width": 116,
+   "height": 116,
+   "sha256": "f0a58905a40bb8386ba9fdb4d3c5327b94bdd1f758bd17826bc783f62952de5a",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "coloured-11",
+   "family": "coloured",
+   "file": "images/coloured-11.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "23c9ab60be5eda8c70554ba92d26799dca7ce5b244b5beab1138d35a1e1486c7",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "logo-0",
+   "family": "logo",
+   "file": "images/logo-0.png",
+   "format": "png",
+   "width": 164,
+   "height": 164,
+   "sha256": "a7d2ac651f212780e0a857cffeb4f184a48a7b86d8831e7f71d31ce43249af0a",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "logo-1",
+   "family": "logo",
+   "file": "images/logo-1.png",
+   "format": "png",
+   "width": 185,
+   "height": 185,
+   "sha256": "3cb31f98fccb7d0573690127a66f22af495503a44fc9e5e2a262e3753e9cf712",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "logo-2",
+   "family": "logo",
+   "file": "images/logo-2.png",
+   "format": "png",
+   "width": 270,
+   "height": 270,
+   "sha256": "9df03c2dc45b56687536f6c65af73699f114dafd5b81cad7f8c5f3207e4e7ffb",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "logo-3",
+   "family": "logo",
+   "file": "images/logo-3.png",
+   "format": "png",
+   "width": 164,
+   "height": 164,
+   "sha256": "03e2aeb888bef5c41e196789365c7854c025193f4dd80cd7448021aae5db15be",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "logo-4",
+   "family": "logo",
+   "file": "images/logo-4.png",
+   "format": "png",
+   "width": 165,
+   "height": 165,
+   "sha256": "253574657abd51abd752d19c23336663c77200c57ff43055dcc8bf8f0a91cd09",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "logo-5",
+   "family": "logo",
+   "file": "images/logo-5.png",
+   "format": "png",
+   "width": 246,
+   "height": 246,
+   "sha256": "a54eb6f818b70871c79930e30db9339ed888e37fabc65dbe1482b8014d837b31",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "logo-6",
+   "family": "logo",
+   "file": "images/logo-6.png",
+   "format": "png",
+   "width": 185,
+   "height": 185,
+   "sha256": "356202b47b823e5861fea07ed120eb4e3c73ea71a5c0f52faaef00dd99793a9d",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "logo-7",
+   "family": "logo",
+   "file": "images/logo-7.png",
+   "format": "png",
+   "width": 227,
+   "height": 227,
+   "sha256": "4fd893b291709178b7df857fe7e7b175f2b3450d8048954ada5b0d0b7bce1cb5",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "logo-8",
+   "family": "logo",
+   "file": "images/logo-8.png",
+   "format": "png",
+   "width": 351,
+   "height": 351,
+   "sha256": "fb23594d23d9f4cdcc58ddd395e4e910bf39f6e4bd5a0b81bf4a6cafd0f63927",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "logo-9",
+   "family": "logo",
+   "file": "images/logo-9.png",
+   "format": "png",
+   "width": 224,
+   "height": 224,
+   "sha256": "3ce86d84e6e6eaa88a2f4666100101e9ce4be33db69e284907569b654bf50409",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "logo-10",
+   "family": "logo",
+   "file": "images/logo-10.png",
+   "format": "png",
+   "width": 232,
+   "height": 232,
+   "sha256": "72fd598c571a6a9e7ed278e22ead98317c22fcc33af6bfa08523425b1156827c",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "logo-11",
+   "family": "logo",
+   "file": "images/logo-11.png",
+   "format": "png",
+   "width": 350,
+   "height": 350,
+   "sha256": "59541885964ad6640dcef66e014125753c5e29715cc5be8dbb99207a121dea7f",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "rotated-0",
+   "family": "rotated",
+   "file": "images/rotated-0.png",
+   "format": "png",
+   "width": 314,
+   "height": 314,
+   "sha256": "042e836387e31a1f77bea4e7dc007068dcc04381cdf7b67ca9292fffd0f54b62",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "rotated-1",
+   "family": "rotated",
+   "file": "images/rotated-1.png",
+   "format": "png",
+   "width": 335,
+   "height": 335,
+   "sha256": "b72cbf1b27d61d4fca0642aaec20a090005fcfe2dfb9f9f9a8e7202a4cc276c2",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "rotated-2",
+   "family": "rotated",
+   "file": "images/rotated-2.png",
+   "format": "png",
+   "width": 387,
+   "height": 387,
+   "sha256": "7328927aff2874782dd53c294e5c4d29e134f9f20e7bde70917864545fe14442",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "rotated-3",
+   "family": "rotated",
+   "file": "images/rotated-3.png",
+   "format": "png",
+   "width": 321,
+   "height": 321,
+   "sha256": "8d2d928cc7e18e6e2394868c65da46d7e4b8f560ea37339ad4d3aac330e6a2e1",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "rotated-4",
+   "family": "rotated",
+   "file": "images/rotated-4.png",
+   "format": "png",
+   "width": 339,
+   "height": 339,
+   "sha256": "918e0a29fbd88fe3a7dfc37ad15677774bc44468c8cb4cdc9e3ab5285947baae",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "rotated-5",
+   "family": "rotated",
+   "file": "images/rotated-5.png",
+   "format": "png",
+   "width": 445,
+   "height": 445,
+   "sha256": "fe49c7e677cd57b6509f06ce5e304b55f02c4cf18bf38c9d21ab904db7f562c2",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "rotated-6",
+   "family": "rotated",
+   "file": "images/rotated-6.png",
+   "format": "png",
+   "width": 358,
+   "height": 358,
+   "sha256": "4be10a739ba8fe21f190238e04377a86d4e624953b04f0d0938c8c1ec7c038a5",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "rotated-7",
+   "family": "rotated",
+   "file": "images/rotated-7.png",
+   "format": "png",
+   "width": 389,
+   "height": 389,
+   "sha256": "4866a503a9a9910038d62e501962f8fb96c4c5f02b8c297d5b2ba980f4373c1d",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "rotated-8",
+   "family": "rotated",
+   "file": "images/rotated-8.png",
+   "format": "png",
+   "width": 451,
+   "height": 451,
+   "sha256": "c4f525964ab9a9fca4d270466ea8246aaff86a4a764d05f0f8332666227581bc",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "rotated-9",
+   "family": "rotated",
+   "file": "images/rotated-9.png",
+   "format": "png",
+   "width": 345,
+   "height": 330,
+   "sha256": "49a524e7f92bf844136ca44468c8763d5577ddd8662434bbeacfcdd6bafb25d3",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "rotated-10",
+   "family": "rotated",
+   "file": "images/rotated-10.png",
+   "format": "png",
+   "width": 369,
+   "height": 353,
+   "sha256": "97d3373e1c6fed4a22ae32088b47bbbc6f5ed3cb745630b1e83935aae95a0b6f",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "rotated-11",
+   "family": "rotated",
+   "file": "images/rotated-11.png",
+   "format": "png",
+   "width": 498,
+   "height": 470,
+   "sha256": "567714e0fc8219c0e229165c9f4fbbfe54a558522f71f2600b7c38c1de1bac2e",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "blurred-0",
+   "family": "blurred",
+   "file": "images/blurred-0.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "5bc822e5b2c3c2398f28ce98c08d0c3452807d47af7f5672eeeea8a9c232e31a",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "blurred-1",
+   "family": "blurred",
+   "file": "images/blurred-1.png",
+   "format": "png",
+   "width": 198,
+   "height": 198,
+   "sha256": "6e59548c2001d843648208c130c04a9c7d4eb0fd9e113ae70d6de61d6b565539",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "blurred-2",
+   "family": "blurred",
+   "file": "images/blurred-2.png",
+   "format": "png",
+   "width": 296,
+   "height": 296,
+   "sha256": "c8379d923262781214bb8eef489f8a85a15cbd9337897514c1ff02e8900bce88",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "blurred-3",
+   "family": "blurred",
+   "file": "images/blurred-3.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "b6dd5d59cdc5e56e0a294f9d926011fddfc068441f4df69d3750943464198438",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "blurred-4",
+   "family": "blurred",
+   "file": "images/blurred-4.png",
+   "format": "png",
+   "width": 174,
+   "height": 174,
+   "sha256": "47a3389c68f7d3bd5e1ea23238023161cd502ae1ecc731d8cce85cdbff153fc3",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "blurred-5",
+   "family": "blurred",
+   "file": "images/blurred-5.png",
+   "format": "png",
+   "width": 296,
+   "height": 296,
+   "sha256": "a5ac98bcc941d8132ae8dd4c6351e36943d712fcd6664359c6167477c948c2e3",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "blurred-6",
+   "family": "blurred",
+   "file": "images/blurred-6.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "1947a1fe9bd89ecedc63a6003ff3d2a8a9b7380aac3299746e8dc8a38e6da5ec",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "blurred-7",
+   "family": "blurred",
+   "file": "images/blurred-7.png",
+   "format": "png",
+   "width": 198,
+   "height": 198,
+   "sha256": "6e59548c2001d843648208c130c04a9c7d4eb0fd9e113ae70d6de61d6b565539",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "blurred-8",
+   "family": "blurred",
+   "file": "images/blurred-8.png",
+   "format": "png",
+   "width": 296,
+   "height": 296,
+   "sha256": "a20ea645773dcde4abfca85f80e9d04a14da56f7536f87413f976c76e22455ad",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "blurred-9",
+   "family": "blurred",
+   "file": "images/blurred-9.png",
+   "format": "png",
+   "width": 148,
+   "height": 148,
+   "sha256": "a76417f62622d7e5e1e32d5ec3ed5132fcab0ded91fe37e45420b188837a29ef",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "blurred-10",
+   "family": "blurred",
+   "file": "images/blurred-10.png",
+   "format": "png",
+   "width": 174,
+   "height": 174,
+   "sha256": "1f8b72c50b614eaaf176d97cf4b388f84449e8bb71bd234a968d0fb662c56088",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "blurred-11",
+   "family": "blurred",
+   "file": "images/blurred-11.png",
+   "format": "png",
+   "width": 296,
+   "height": 296,
+   "sha256": "eaa4de979108828841507eabd333e98d505137a18732b956860aaaf7186a1d2f",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "jpeg-0",
+   "family": "jpeg",
+   "file": "images/jpeg-0.jpg",
+   "format": "jpeg",
+   "width": 74,
+   "height": 74,
+   "sha256": "6b80761aaee50d8f0264b2550d3fd1ebb0157191cc9a0e428a2ac2d44970ffad",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "jpeg-1",
+   "family": "jpeg",
+   "file": "images/jpeg-1.jpg",
+   "format": "jpeg",
+   "width": 99,
+   "height": 99,
+   "sha256": "550cce3ef6121629030bf9294f15b5f4ebac45265d40c6f5604e40eaf9366a95",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "jpeg-2",
+   "family": "jpeg",
+   "file": "images/jpeg-2.jpg",
+   "format": "jpeg",
+   "width": 148,
+   "height": 148,
+   "sha256": "0d2fb6b077dd35525425115b71269155416c70ca37c44bcf13182d15a476d94a",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "jpeg-3",
+   "family": "jpeg",
+   "file": "images/jpeg-3.jpg",
+   "format": "jpeg",
+   "width": 74,
+   "height": 74,
+   "sha256": "001e6da5cc38128e3a2555899050ae4d64dd74e5854e1b7754dba900bbc21cc5",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "jpeg-4",
+   "family": "jpeg",
+   "file": "images/jpeg-4.jpg",
+   "format": "jpeg",
+   "width": 207,
+   "height": 177,
+   "sha256": "2ead86997b14c12cfa88602d740e01c96452a9cc5b03cb5c2b32e7746df532bf",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "jpeg-5",
+   "family": "jpeg",
+   "file": "images/jpeg-5.jpg",
+   "format": "jpeg",
+   "width": 268,
+   "height": 238,
+   "sha256": "17a95b51da29f2456fd5f5e0579f23b59c75bdef3cd1aa513f348e6aa32d5e77",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "jpeg-6",
+   "family": "jpeg",
+   "file": "images/jpeg-6.jpg",
+   "format": "jpeg",
+   "width": 194,
+   "height": 164,
+   "sha256": "dd0f196afda24f18aa0a036df155d40c28baf1cd7cee7ab0b3a38718a98b23a7",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "jpeg-7",
+   "family": "jpeg",
+   "file": "images/jpeg-7.jpg",
+   "format": "jpeg",
+   "width": 219,
+   "height": 189,
+   "sha256": "f24616d05ad1b89fbfb00b47621355021652902ebe29060239d7e5b2d6ad4747",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "jpeg-8",
+   "family": "jpeg",
+   "file": "images/jpeg-8.jpg",
+   "format": "jpeg",
+   "width": 268,
+   "height": 238,
+   "sha256": "46f880f74b4f487d6c06edd28108bede134d064334df330ab6600ecf27fb5c65",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "jpeg-9",
+   "family": "jpeg",
+   "file": "images/jpeg-9.jpg",
+   "format": "jpeg",
+   "width": 194,
+   "height": 164,
+   "sha256": "64619e8997ceb2dc9d32fa32c87be6e2c031d92f3835043d8fe068915b46b7c7",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "jpeg-10",
+   "family": "jpeg",
+   "file": "images/jpeg-10.jpg",
+   "format": "jpeg",
+   "width": 207,
+   "height": 177,
+   "sha256": "7052cfb7406e5167badc0e8c1471c38a07691f4ab8804e76c7ffe86ac890b4a5",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "jpeg-11",
+   "family": "jpeg",
+   "file": "images/jpeg-11.jpg",
+   "format": "jpeg",
+   "width": 268,
+   "height": 238,
+   "sha256": "cfb839c050d010892f56f1fc48d17943ae13acf20d99c36f96277d76c121214a",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "no-quiet-0",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-0.png",
+   "format": "png",
+   "width": 87,
+   "height": 87,
+   "sha256": "db5bdd694087a1fc4a2ef20314eaf8d3937d7a7502dae394dbf7158d38619253",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "no-quiet-1",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-1.png",
+   "format": "png",
+   "width": 180,
+   "height": 180,
+   "sha256": "ae6a83fcc36f22da6a170dd670b6c7c05ba0f4d8447eb3197a17ad123a234314",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "no-quiet-2",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-2.png",
+   "format": "png",
+   "width": 265,
+   "height": 265,
+   "sha256": "aff4fd7509e8e97d0c65bf75d3cbbd295ff718163827382e3cc6c0fa0cd0e829",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "no-quiet-3",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-3.png",
+   "format": "png",
+   "width": 153,
+   "height": 153,
+   "sha256": "1c4c6ff2dbd234ddb2a076fe6f39cc57d1c94ad52d6677e2bf7616e1425de033",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "no-quiet-4",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-4.png",
+   "format": "png",
+   "width": 84,
+   "height": 84,
+   "sha256": "8603d5ee003bb47e03f64d43ffd19b40fc2c23f9f8ff703f3a29a30cda1cc364",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "no-quiet-5",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-5.png",
+   "format": "png",
+   "width": 225,
+   "height": 225,
+   "sha256": "32d130934d24f5217fa308f84fa50556532d6968c49684e54f9deccae4bc4e44",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "no-quiet-6",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-6.png",
+   "format": "png",
+   "width": 207,
+   "height": 207,
+   "sha256": "3d8512ab17312c443b446f91554cc3b22a1cbab4785ae079aa94f307eba1e515",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "no-quiet-7",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-7.png",
+   "format": "png",
+   "width": 168,
+   "height": 168,
+   "sha256": "bc79ef2a4310fc7097f9d29df5737d26af240d37b0bb1dae7f099ed28e7c2685",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "no-quiet-8",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-8.png",
+   "format": "png",
+   "width": 145,
+   "height": 145,
+   "sha256": "cdd384403c2626fed5e2056091609673b33531bb84d770542938f2524ad142a0",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "no-quiet-9",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-9.png",
+   "format": "png",
+   "width": 167,
+   "height": 167,
+   "sha256": "89764a14600a2c77c4feb1d372df3773b866ef8141502341f734a3569dfcbfd4",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "no-quiet-10",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-10.png",
+   "format": "png",
+   "width": 204,
+   "height": 204,
+   "sha256": "6b6ffdf513abc5c7faefa2e131ab6ac593ffed329ad0e34fb142da944962a08a",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "no-quiet-11",
+   "family": "no_quiet_zone",
+   "file": "images/no-quiet-11.png",
+   "format": "png",
+   "width": 215,
+   "height": 215,
+   "sha256": "638550d8033c9dba1408ec66523730a7b4eb57fdb61df092c235adf3dc4bdb2f",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "several-0",
+   "family": "several",
+   "file": "images/several-0.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "41f67ccc6ec95e1727264f6725670d17df6144ed1f5bdaa5218fea0188f8d831",
+   "expect": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "several-1",
+   "family": "several",
+   "file": "images/several-1.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "23483f282733cec68633824aaab752a113963de905dbabedfa5769b2d8fe4e89",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "several-2",
+   "family": "several",
+   "file": "images/several-2.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "6f80c9c00d535f530ffa8d8d7f0c43b03c143fa64d19385405ad4e5c676d94b9",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+    "mailto:deals@example.org?subject=Hi",
+    "tel:+15550100",
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "several-3",
+   "family": "several",
+   "file": "images/several-3.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "5d27484cefa7fa8036d3ed034d9d92a425bcba887d07f64db3334228d9049a47",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi",
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "several-4",
+   "family": "several",
+   "file": "images/several-4.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "a7ead40026db306c50abadfff98b1ede0843ece7b01573019d15df156b6fe84b",
+   "expect": [
+    "tel:+15550100",
+    "Contact me on the other app: user_8842",
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "several-5",
+   "family": "several",
+   "file": "images/several-5.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "88454dd058896246fad2406853653ef77e50213ff852dfc07daa21ffbf7ef45d",
+   "expect": [
+    "Contact me on the other app: user_8842",
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "several-6",
+   "family": "several",
+   "file": "images/several-6.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "41f67ccc6ec95e1727264f6725670d17df6144ed1f5bdaa5218fea0188f8d831",
+   "expect": [
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "several-7",
+   "family": "several",
+   "file": "images/several-7.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "d4a80db870dc223cfeb1d41a6e20bb4ac131a32f54e95dfb4f674ac856dae36d",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "several-8",
+   "family": "several",
+   "file": "images/several-8.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "6f80c9c00d535f530ffa8d8d7f0c43b03c143fa64d19385405ad4e5c676d94b9",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;",
+    "mailto:deals@example.org?subject=Hi",
+    "tel:+15550100",
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "several-9",
+   "family": "several",
+   "file": "images/several-9.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "c7ab1917a34277518747e0f1c235536923f0f1e9d341ff2244da0f5e0eec95cc",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi",
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "several-10",
+   "family": "several",
+   "file": "images/several-10.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "a7ead40026db306c50abadfff98b1ede0843ece7b01573019d15df156b6fe84b",
+   "expect": [
+    "tel:+15550100",
+    "Contact me on the other app: user_8842",
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "several-11",
+   "family": "several",
+   "file": "images/several-11.png",
+   "format": "png",
+   "width": 900,
+   "height": 700,
+   "sha256": "4cf51f7c750daa00d175d0412284feb0b6f7a62d2e9918e9b0262bea1a8d80c4",
+   "expect": [
+    "Contact me on the other app: user_8842",
+    "https://example.com/join?ref=4417",
+    "https://t.me/+AbCdEfGh1234",
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "combined-0",
+   "family": "combined",
+   "file": "images/combined-0.png",
+   "format": "png",
+   "width": 111,
+   "height": 111,
+   "sha256": "50e746eb33d838b0b6263e9f947116d6a2b28a1fb166ee4437169afa0c9ba678",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "combined-1",
+   "family": "combined",
+   "file": "images/combined-1.png",
+   "format": "png",
+   "width": 132,
+   "height": 132,
+   "sha256": "319bd8aee1a833cf5a5840911726149a6fdbba69be3baa3fa7068920950d0f25",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "combined-2",
+   "family": "combined",
+   "file": "images/combined-2.png",
+   "format": "png",
+   "width": 340,
+   "height": 340,
+   "sha256": "263c6aa681cb8b7c7a25c84be57cbfc07f32eea7199ff04de09f4a21473d493e",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "combined-3",
+   "family": "combined",
+   "file": "images/combined-3.png",
+   "format": "png",
+   "width": 177,
+   "height": 157,
+   "sha256": "b2b0030d4ca5f8690eba01da25be70c773e8d0c326bba81dd08a889bea7e7c1f",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "combined-4",
+   "family": "combined",
+   "file": "images/combined-4.png",
+   "format": "png",
+   "width": 116,
+   "height": 116,
+   "sha256": "16c13073cab7b6a1ce5b27706f3687e41d7cc262ba5e0b5368530843c39cb593",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "combined-5",
+   "family": "combined",
+   "file": "images/combined-5.png",
+   "format": "png",
+   "width": 185,
+   "height": 185,
+   "sha256": "8674b9d7ca3a14c20ac167e6af48bd512d0e01fe82b2080230e276221f3a9990",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  },
+  {
+   "name": "combined-6",
+   "family": "combined",
+   "file": "images/combined-6.png",
+   "format": "png",
+   "width": 111,
+   "height": 111,
+   "sha256": "50e746eb33d838b0b6263e9f947116d6a2b28a1fb166ee4437169afa0c9ba678",
+   "expect": [
+    "https://example.com/join?ref=4417"
+   ]
+  },
+  {
+   "name": "combined-7",
+   "family": "combined",
+   "file": "images/combined-7.png",
+   "format": "png",
+   "width": 132,
+   "height": 132,
+   "sha256": "319bd8aee1a833cf5a5840911726149a6fdbba69be3baa3fa7068920950d0f25",
+   "expect": [
+    "https://t.me/+AbCdEfGh1234"
+   ]
+  },
+  {
+   "name": "combined-8",
+   "family": "combined",
+   "file": "images/combined-8.png",
+   "format": "png",
+   "width": 340,
+   "height": 340,
+   "sha256": "66984e4ac05965408ac47c29c70d64e2d0d53dc2ea10e43da37ce51658790a5e",
+   "expect": [
+    "WIFI:T:WPA;S:CafeGuest;P:correct-horse;;"
+   ]
+  },
+  {
+   "name": "combined-9",
+   "family": "combined",
+   "file": "images/combined-9.png",
+   "format": "png",
+   "width": 177,
+   "height": 157,
+   "sha256": "b2b0030d4ca5f8690eba01da25be70c773e8d0c326bba81dd08a889bea7e7c1f",
+   "expect": [
+    "mailto:deals@example.org?subject=Hi"
+   ]
+  },
+  {
+   "name": "combined-10",
+   "family": "combined",
+   "file": "images/combined-10.png",
+   "format": "png",
+   "width": 116,
+   "height": 116,
+   "sha256": "16c13073cab7b6a1ce5b27706f3687e41d7cc262ba5e0b5368530843c39cb593",
+   "expect": [
+    "tel:+15550100"
+   ]
+  },
+  {
+   "name": "combined-11",
+   "family": "combined",
+   "file": "images/combined-11.png",
+   "format": "png",
+   "width": 185,
+   "height": 185,
+   "sha256": "6c9a90e79da3cec2e5eb2fa4ab0a6f60507bda04642f9798596541b372d6add4",
+   "expect": [
+    "Contact me on the other app: user_8842"
+   ]
+  }
+ ]
+}
